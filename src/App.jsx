@@ -4,7 +4,7 @@ import Hero from "./components/Hero";
 import Programs from "./components/Programs";
 import Features from "./components/Features";
 import Instructors from "./components/Instructors";
-import Newsletter from "./components/Newsletter";
+import Newsletter from "./components/NewsLetter";
 import Footer from "./components/Footer";
 
 export default function App() {
